@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit Naming"
+  short_description: "Коммиты в формате feat: / fix: с описанием"
+  default_prompt: "$commit-naming"

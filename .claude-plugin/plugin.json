@@ -1,0 +1,9 @@
+{
+  "name": "commit-naming",
+  "version": "1.0.0",
+  "description": "Commit messages as feat: <description> or fix: <description>, in English unless instructions require another language.",
+  "author": {
+    "name": "Terminaft"
+  },
+  "license": "MIT"
+}

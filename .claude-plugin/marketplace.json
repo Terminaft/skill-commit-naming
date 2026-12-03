@@ -1,0 +1,14 @@
+{
+  "name": "commit-naming",
+  "owner": {
+    "name": "Terminaft"
+  },
+  "description": "Commit naming skill for Codex and Claude Code.",
+  "plugins": [
+    {
+      "name": "commit-naming",
+      "source": "./",
+      "description": "Commit messages as feat: <description> or fix: <description>, in English unless instructions require another language."
+    }
+  ]
+}
