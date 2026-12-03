@@ -8,7 +8,7 @@
     {
       "name": "commit-naming",
       "source": "./",
-      "description": "Commit messages as feat: <description> or fix: <description>, in English unless instructions require another language."
+      "description": "Commit messages as <type>: <description> with type feat, fix, docs or chore, in English unless instructions require another language."
     }
   ]
 }
