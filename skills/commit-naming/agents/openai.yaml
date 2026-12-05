@@ -1,4 +1,4 @@
 interface:
   display_name: "Commit Naming"
-  short_description: "Коммиты feat: / fix: / docs: / chore: с описанием"
+  short_description: "Commits as feat: / fix: / docs: / chore: with a description"
   default_prompt: "$commit-naming"

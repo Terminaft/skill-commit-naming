@@ -34,6 +34,10 @@ No other types and no scopes: never `refactor:`, `test:`, `ci:`, `build:`, `perf
 - Keep the subject within 72 characters. Name what changed for the user or the code, not how you worked on it.
 - Add a body after a blank line only when the reason or a consequence is not obvious from the diff. Keep trailers the environment requires, such as co-author lines.
 
+## Language of the conversation
+
+This skill fixes the language of commit messages only. Talk to the user about a commit in the language they write in, and keep the message itself in the language the rules above give.
+
 ## Existing commits
 
 Apply the format to new commits. Do not rewrite commits that are already pushed just to rename them. Rename an unpushed commit only when the user asks or when you are amending your own commit anyway.

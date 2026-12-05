@@ -1,30 +1,32 @@
 # commit-naming
 
-Скилл для Codex и Claude Code: агент называет каждый коммит `<тип>: <описание>`, где тип — `feat`, `fix`, `docs` или `chore`.
+A skill for Codex and Claude Code: the agent names every commit `<type>: <description>`, where the type is `feat`, `fix`, `docs`, or `chore`.
 
-## Правила
+The agent talks to you in the language you write in; the commit message follows the rules below whatever that language is.
 
-- `feat:` — новая функциональность: фича, экран, модуль, новый скилл или инструмент.
-- `fix:` — исправление неправильного поведения: баг, падение, неверный текст или данные.
-- `docs:` — только документация: README, `AGENTS.md`, гайды, планы, комментарии.
-- `chore:` — обслуживание без изменения поведения: зависимости, сборка, CI, скрипты, рефакторинг, правки только в тестах.
-- Других типов и скоупов нет: ни `refactor:`, ни `test:`, ни `feat(api):`.
-- Описание на английском, в прошедшем времени, со строчной буквы, без точки, до 72 символов: `feat: added report export`.
-- Другой язык — только если пользователь или инструкции проекта (`AGENTS.md`, `CLAUDE.md`) явно его задают. Стиль старых коммитов в истории таким указанием не считается. Префикс типа остаётся английским на любом языке.
-- Уже запушенные коммиты не переименовываются.
+## Rules
 
-Подробности — в [SKILL.md](skills/commit-naming/SKILL.md).
+- `feat:` is new functionality: a feature, a screen, a module, a new skill or tool.
+- `fix:` corrects wrong behaviour: a bug, a crash, wrong text or data.
+- `docs:` is documentation only: README, `AGENTS.md`, guides, plans, comments.
+- `chore:` is maintenance without a change in behaviour: dependencies, build, CI, scripts, refactoring, changes to tests only.
+- There are no other types and no scopes: no `refactor:`, no `test:`, no `feat(api):`.
+- The description is in English, in the past tense, starts with a lowercase letter, has no trailing period, and fits in 72 characters: `feat: added report export`.
+- Another language is used only when the user or the project's instructions (`AGENTS.md`, `CLAUDE.md`) state it explicitly. The style of older commits in the history is not such an instruction. The type prefix stays English in every language.
+- Commits that are already pushed are not renamed.
 
-## Установка
+Details are in [SKILL.md](skills/commit-naming/SKILL.md).
 
-### Codex и Orca
+## Installation
+
+### Codex and Orca
 
 ```sh
 git clone https://github.com/Terminaft/skill-commit-naming.git ~/Projects/Skills/commit-naming
 ln -s ~/Projects/Skills/commit-naming/skills/commit-naming ~/.agents/skills/commit-naming
 ```
 
-`~/.agents/skills` — общая папка скиллов Orca, её читает и Codex. Не ставьте скилл ещё и в `~/.codex/skills`, иначе в Codex он появится дважды.
+`~/.agents/skills` is Orca's shared skills folder, and Codex reads it too. Do not also install the skill into `~/.codex/skills`, or it will appear in Codex twice.
 
 ### Claude Code
 
@@ -33,12 +35,12 @@ ln -s ~/Projects/Skills/commit-naming/skills/commit-naming ~/.agents/skills/comm
 /plugin install commit-naming@commit-naming
 ```
 
-## Обновление
+## Updating
 
-- Codex и Orca: `git -C ~/Projects/Skills/commit-naming pull`.
-- Claude Code: `/plugin marketplace update commit-naming`, затем `/plugin update commit-naming@commit-naming`. Claude Code кеширует плагин по версии, поэтому при каждом изменении скилла повышайте `version` в `.claude-plugin/plugin.json`.
-- Уже запущенные сессии новую версию не видят: нужна новая сессия.
+- Codex and Orca: `git -C ~/Projects/Skills/commit-naming pull`.
+- Claude Code: `/plugin marketplace update commit-naming`, then `/plugin update commit-naming@commit-naming`. Claude Code caches a plugin by version, so raise `version` in `.claude-plugin/plugin.json` with every change to the skill.
+- Sessions that are already running do not see the new version: start a new one.
 
-## Лицензия
+## License
 
 [MIT](LICENSE)
