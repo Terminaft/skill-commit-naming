@@ -1,6 +1,6 @@
 ---
 name: commit-naming
-description: Use whenever you write a git commit message - a regular commit, a merge commit, a squash, an amend, or a reword. Every message is "<type>: <description>" with type feat, fix, docs, or chore, and the description in English unless the user or the project's instructions explicitly require another language.
+description: Use whenever you write a git commit message - a regular commit, a merge commit, a squash, an amend, or a reword. Every message starts with a type prefix - feat, fix, docs, or chore - then a colon and a description, in English unless the user or the project's instructions explicitly require another language.
 ---
 
 # Commit Naming

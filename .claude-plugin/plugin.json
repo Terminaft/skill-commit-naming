@@ -1,6 +1,6 @@
 {
   "name": "commit-naming",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Commit messages as <type>: <description> with type feat, fix, docs or chore, in English unless instructions require another language.",
   "author": {
     "name": "Terminaft"
